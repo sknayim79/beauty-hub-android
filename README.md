@@ -1,38 +1,23 @@
 # Beauty Hub Android App
 
-A native Android beauty hub application built using Kotlin.
+A modern beauty service booking and product shopping Android application built using Kotlin.
 
-## Features
-- Beauty services
-- Modern user interface
-- Easy navigation
+## ✨ Features
+- **Service Booking:** Browse and schedule salon and beauty appointments easily.
+- **Product Catalog:** Explore skincare, haircare, and cosmetic products.
+- **User Profiles:** Manage bookings, saved addresses, and order history.
+- **Modern UI:** Clean and responsive design built for Android devices.
 
-## Technology
-- Kotlin
-- Android Studio
-- Gradle
-# Beauty Hub Android App
+## 🛠️ Tech Stack
+- **Language:** Kotlin
+- **Platform:** Android SDK
+- **Architecture:** MVVM (Model-View-ViewModel)
 
-A native Android beauty hub application built using Kotlin.
-
-## Features
-* Beauty services
-* Modern user interface
-* Easy navigation
-
-## Technology
-* Kotlin
-* Android Studio
-* Gradle
-
-## Screenshots
-
-| Home Screen | Services Screen |
-| :---: | :---: |
-| ![Home](link-to-home-screenshot.png) | ![Services](link-to-services-screenshot.png) |
-
-## Download & Installation
-1. Go to the **Releases** or **Actions** tab of this repository to download the latest `.apk` file.
-2. Open the downloaded APK file on your Android device.
-3. Enable **"Install from Unknown Sources"** if prompted, and complete the installation.
+## 🚀 Getting Started
+1. Clone this repository:
+   ```bash
+   git clone https://github.com
+   ```
+2. Open the project in **Android Studio**.
+3. Sync Gradle files and run the app on an emulator or physical device.
 4. 
